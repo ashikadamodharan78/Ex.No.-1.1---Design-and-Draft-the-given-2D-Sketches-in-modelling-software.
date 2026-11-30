@@ -24,10 +24,11 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="914" height="655" alt="Screenshot 2026-11-27 161522" src="https://github.com/user-attachments/assets/ef1c1bc6-8484-4dcb-940a-d88fe0e48392" />
+
 
 ## OUTPUT
-<img width="914" height="655" alt="Screenshot 2026-11-27 161522" src="https://github.com/user-attachments/assets/064b60b8-2a4c-46e6-aeb1-c208c6d15e37" />
+<img width="1104" height="763" alt="Screenshot 2026-11-30 152900" src="https://github.com/user-attachments/assets/181fa798-cabe-410c-aad3-09a2bc0c637d" />
 
 
 ## RESULT
