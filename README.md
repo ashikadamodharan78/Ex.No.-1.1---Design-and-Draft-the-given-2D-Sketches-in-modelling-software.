@@ -13,6 +13,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 <img width="862" height="695" alt="Screenshot 2026-11-27 161409" src="https://github.com/user-attachments/assets/97618280-041c-4a2b-84e4-eb87487607ba" />
+
+
 *Take xy plane                                                                                                                                                                                                              
 *Draw a vertical centreline                                                                                                                                                                                                     
 *Draw the circles using point                                                                                                                                                                                            
